@@ -14,4 +14,12 @@ Statisk pizzeriasajt. Visar Växa-paketet (**29&nbsp;900&nbsp;kr**).
 
 ## DNS (pizzeria.torneusstudios.se)
 
-Lägg hos One.com efter Vercel-projektet skapats — CNAME dokumenteras i README efter deploy.
+Domänen är tillagd i Vercel (`verified`) men DNS hos One.com saknar pekning (`misconfigured`).
+
+| Typ   | Namn       | Värde                                   |
+|-------|------------|-----------------------------------------|
+| CNAME | `pizzeria` | `2a766aca9b8d404a.vercel-dns-017.com`   |
+
+Fallback: `cname.vercel-dns.com`.
+
+Live redan nu: https://exempel-pizzeria-fiamma.vercel.app
