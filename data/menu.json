@@ -1,0 +1,111 @@
+{
+  "restaurant": "Pizzeria Fiamma",
+  "currency": "SEK",
+  "dagensLunch": {
+    "enabled": true,
+    "title": "Dagens lunch",
+    "subtitle": "Vardagar 11:00–14:30",
+    "price": 129,
+    "includes": "Pizza eller pasta efter dagens val · sallad · kaffe",
+    "today": {
+      "name": "Lunch: Quattro Formaggi",
+      "description": "Mozzarella, gorgonzola, pecorino och parmesan. Serveras med grönsallad.",
+      "image": "/images/lunch.webp"
+    }
+  },
+  "categories": [
+    { "id": "pizza", "label": "Pizza" },
+    { "id": "sallad", "label": "Sallad" },
+    { "id": "pasta", "label": "Pasta" }
+  ],
+  "filters": [
+    { "id": "all", "label": "Alla" },
+    { "id": "pizza", "label": "Pizza" },
+    { "id": "sallad", "label": "Sallad" },
+    { "id": "vegetariskt", "label": "Vegetariskt" },
+    { "id": "glutenfritt", "label": "Glutenfritt" }
+  ],
+  "items": [
+    {
+      "id": "margherita",
+      "name": "Margherita",
+      "description": "San Marzano-tomat, fior di latte, basilikum, olivolja",
+      "price": 129,
+      "category": "pizza",
+      "tags": ["vegetariskt", "glutenfritt"],
+      "image": "/images/pizza-margherita.webp"
+    },
+    {
+      "id": "diavola",
+      "name": "Diavola",
+      "description": "Tomat, mozzarella, spicy salami, chiliolja",
+      "price": 155,
+      "category": "pizza",
+      "tags": [],
+      "image": "/images/pizza-diavola.webp"
+    },
+    {
+      "id": "funghi",
+      "name": "Funghi",
+      "description": "Tomat, mozzarella, svamp, vitlök, oregano",
+      "price": 145,
+      "category": "pizza",
+      "tags": ["vegetariskt", "glutenfritt"],
+      "image": "/images/pizza-funghi.webp"
+    },
+    {
+      "id": "capricciosa",
+      "name": "Capricciosa",
+      "description": "Tomat, mozzarella, skinka, champinjoner, kronärtskocka",
+      "price": 159,
+      "category": "pizza",
+      "tags": ["glutenfritt"],
+      "image": "/images/pizza-diavola.webp"
+    },
+    {
+      "id": "vegetariana",
+      "name": "Vegetariana",
+      "description": "Grillade grönsaker, mozzarella, pesto",
+      "price": 149,
+      "category": "pizza",
+      "tags": ["vegetariskt", "glutenfritt"],
+      "image": "/images/pizza-funghi.webp"
+    },
+    {
+      "id": "caesar",
+      "name": "Caesarsallad",
+      "description": "Romansallad, krutonger, parmesan, caesardressing",
+      "price": 135,
+      "category": "sallad",
+      "tags": ["vegetariskt"],
+      "image": "/images/salad.webp"
+    },
+    {
+      "id": "insalata",
+      "name": "Insalata Mista",
+      "description": "Säsongens grönt, tomat, oliver, citronvinaigrette",
+      "price": 119,
+      "category": "sallad",
+      "tags": ["vegetariskt", "glutenfritt"],
+      "image": "/images/salad.webp"
+    },
+    {
+      "id": "arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Tomat, vitlök, chili, persilja",
+      "price": 139,
+      "category": "pasta",
+      "tags": ["vegetariskt"],
+      "image": "/images/pasta.webp"
+    },
+    {
+      "id": "carbonara",
+      "name": "Spaghetti Carbonara",
+      "description": "Guanciale, pecorino, äggula, svartpeppar",
+      "price": 155,
+      "category": "pasta",
+      "tags": [],
+      "image": "/images/pasta.webp"
+    }
+  ]
+}
